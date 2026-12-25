@@ -129,14 +129,14 @@
     _type: pubid:calconnect:standard
     series: S
     number: '0601'
-    year: '2006'
-  :file: data/cc-s-0601-2006.yaml
+    year: '2005'
+  :file: data/cc-s-0601-2005.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: S
     number: '0601'
-    year: '2005'
-  :file: data/cc-s-0601-2005.yaml
+    year: '2006'
+  :file: data/cc-s-0601-2006.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: R
@@ -243,14 +243,14 @@
     _type: pubid:calconnect:standard
     series: S
     number: '0706'
-    year: '2008'
-  :file: data/cc-s-0706-2008.yaml
+    year: '2007'
+  :file: data/cc-s-0706-2007.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: S
     number: '0706'
-    year: '2007'
-  :file: data/cc-s-0706-2007.yaml
+    year: '2008'
+  :file: data/cc-s-0706-2008.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: Adv
@@ -1024,14 +1024,14 @@
     _type: pubid:calconnect:standard
     series: WD
     number: '51012'
-    year: '2017'
-  :file: data/cc-wd-51012-2017.yaml
+    year: '2016'
+  :file: data/cc-wd-51012-2016.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: WD
     number: '51012'
-    year: '2016'
-  :file: data/cc-wd-51012-2016.yaml
+    year: '2017'
+  :file: data/cc-wd-51012-2017.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: WD
@@ -1052,16 +1052,16 @@
   :file: data/cc-cd-51015-2015.yaml
 - :id:
     _type: pubid:calconnect:standard
-    series: WD
-    number: '51016'
-    year: '2018'
-  :file: data/cc-wd-51016-2018.yaml
-- :id:
-    _type: pubid:calconnect:standard
     series: CD
     number: '51016'
     year: '2018'
   :file: data/cc-cd-51016-2018.yaml
+- :id:
+    _type: pubid:calconnect:standard
+    series: WD
+    number: '51016'
+    year: '2018'
+  :file: data/cc-wd-51016-2018.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: WD

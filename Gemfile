@@ -12,6 +12,11 @@ source 'https://rubygems.org'
 # fetching a branch that has since been deleted.
 gem 'relaton', git: 'https://github.com/relaton/relaton.git', branch: 'main'
 
+# relaton-fetch is the producer side: the shared crawler.yml runs
+# `bundle exec relaton-fetch <dataset>` while this Gemfile names the gem,
+# instead of `bundle exec ruby crawler.rb`. Revert this line to roll back.
+gem 'relaton-fetch', git: 'https://github.com/relaton/relaton-fetch.git', branch: 'main'
+
 # `build_index_v1.rb` needs no pubid, but the fetcher does once the CalConnect
 # index-v2 producer lands: `Relaton::Calconnect` names
 # `Pubid::Calconnect::Identifier` as the index `pubid_class:`, and that class

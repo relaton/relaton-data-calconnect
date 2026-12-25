@@ -1,0 +1,74 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 1,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {
+    "HttpError": 1
+  },
+  "lists": {
+    "failed": [
+      {
+        "id": "calconnect",
+        "url": "https://standards.calconnect.org/cc/index.json",
+        "phase": "fetch",
+        "error": "HttpError",
+        "message": "HTTP 404"
+      }
+    ],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T19:33:25+00:00",
+  "finished_at": "2026-12-25T19:33:26+00:00",
+  "duration_seconds": 1.57,
+  "version": 1,
+  "dataset": "calconnect",
+  "repository": "relaton/relaton-data-calconnect",
+  "run_id": "51836696750",
+  "source_revision": "3b6031008976f89b6b5c0cc45ddc49e31da7b7e4",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

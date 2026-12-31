@@ -14,6 +14,8 @@ docnumber: '0812-1'
 date:
 - type: published
   at: '2008-11-07'
+- type: updated
+  at: '2008-11-07'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,10 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>An introduction to the Calendaring and Scheduling Consortium (CalConnect):
+    its purpose, organization and activities, presented at the CalConnect December
+    2008 meeting.</p>\n"
 status:
   stage:
     content: published

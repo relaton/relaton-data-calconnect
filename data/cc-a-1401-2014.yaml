@@ -14,6 +14,8 @@ docnumber: '1401'
 date:
 - type: published
   at: '2014-02-26'
+- type: updated
+  at: '2014-02-26'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable XXIX, February 5-7, 2014.</p>\n"
 status:
   stage:
     content: published

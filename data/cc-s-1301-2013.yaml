@@ -14,6 +14,8 @@ docnumber: '1301'
 date:
 - type: published
   at: '2013-01-10'
+- type: updated
+  at: '2013-01-10'
 contributor:
 - role:
   - type: author
@@ -57,7 +59,11 @@ language:
 script:
 - Latn
 abstract:
-- content: "<p>This document describes standard messages and interactions for service interactions with a system that hosts calendar-based information using SOAP. Hosted information can be either traditional personal and enterprise calendar information or services that support XML payloads developed in conformance with the WS-Calendar specification.</p>\n"
+- content: "<p>This document describes standard messages and interactions for service
+    interactions with a system that hosts calendar-based information using SOAP. Hosted
+    information can be either traditional personal and enterprise calendar information
+    or services that support XML payloads developed in conformance with the WS-Calendar
+    specification.</p>\n"
 status:
   stage:
     content: published

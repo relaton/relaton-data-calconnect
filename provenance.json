@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-calconnect",
   "workflow": "Crawler",
-  "run_id": "52833945323",
+  "run_id": "53047251880",
   "run_attempt": "1",
-  "source_revision": "738b27d48cbfeb15e470a3c9e7c3f94e7392b68a",
+  "source_revision": "351c281184bf67a6bc2bbca8f53209f719927ff0",
   "crawler": "bundle exec relaton-fetch calconnect",
-  "crawled_at": "2026-12-30T20:30:56Z"
+  "crawled_at": "2026-12-31T22:18:53Z"
 }

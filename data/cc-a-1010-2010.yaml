@@ -14,6 +14,8 @@ docnumber: '1010'
 date:
 - type: published
   at: '2010-09-10'
+- type: updated
+  at: '2010-09-10'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>TC MOBILE Interoperability Test Event Report.</p>\n"
 status:
   stage:
     content: published

@@ -14,6 +14,8 @@ docnumber: '10006'
 date:
 - type: published
   at: '2019-03-18'
+- type: updated
+  at: '2019-03-18'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,10 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides the CalConnect intellectual property rights
+    policy, which governs all standardization activities at CalConnect. The CalConnect
+    patent policy is described in a separate CalConnect Directive.</p>\n"
 status:
   stage:
     content: published

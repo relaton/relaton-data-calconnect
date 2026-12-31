@@ -14,6 +14,8 @@ docnumber: '34000'
 date:
 - type: published
   at: '2019-01-09'
+- type: updated
+  at: '2019-01-09'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,11 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides a concept system and a standard set of terminology
+    related to date and time, from basic concepts to those of their representation.
+    The scope of the vocabulary corresponds to that of ISO/TC 154/WG 5: Representation
+    of dates and times.</p>\n"
 status:
   stage:
     content: working-draft

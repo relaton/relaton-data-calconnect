@@ -4,7 +4,9 @@ schema_version: v1.5.6
 type: standard
 title:
 - language: en
-  content: 'CalConnect calls on EU to reconsider timeline for proposed seasonal time changes: Workshop and mailing list announced to discuss technical impact of planned changes'
+  content: 'CalConnect calls on EU to reconsider timeline for proposed seasonal time
+    changes: Workshop and mailing list announced to discuss technical impact of planned
+    changes'
   type: main
 docidentifier:
 - content: CC/Adv 18018:2018
@@ -13,6 +15,8 @@ docidentifier:
 docnumber: '18018'
 date:
 - type: published
+  at: '2018-10-30'
+- type: updated
   at: '2018-10-30'
 contributor:
 - role:
@@ -44,6 +48,10 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This advisory calls on the European Union to reconsider the timeline
+    for its proposed seasonal time changes, and announces a CalConnect workshop and
+    mailing list for discussion of the technical impact of the planned changes.</p>\n"
 status:
   stage:
     content: published

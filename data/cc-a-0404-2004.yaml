@@ -14,6 +14,8 @@ docnumber: '0404'
 date:
 - type: published
   at: '2004-09-24'
+- type: updated
+  at: '2004-09-24'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable I, 23-24 September 2004.</p>\n"
 status:
   stage:
     content: published

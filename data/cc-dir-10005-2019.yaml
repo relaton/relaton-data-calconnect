@@ -14,6 +14,8 @@ docnumber: '10005'
 date:
 - type: published
   at: '2019-06-13'
+- type: updated
+  at: '2019-06-13'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,11 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides guidelines on the application of the CalConnect
+    patent policy to the CalConnect standardization and publication process and to
+    document requirements. It does not cover the implementation of requirements in
+    CalConnect standards which involve intellectual property rights, such as patents.</p>\n"
 status:
   stage:
     content: published

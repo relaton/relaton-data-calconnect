@@ -14,6 +14,8 @@ docnumber: '1704'
 date:
 - type: published
   at: '2017-07-21'
+- type: updated
+  at: '2017-07-21'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Test Event and Developers Forum XXXIX, June 12-14, 2017.</p>\n"
 status:
   stage:
     content: published

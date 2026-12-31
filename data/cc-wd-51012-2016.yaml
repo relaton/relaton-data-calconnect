@@ -16,6 +16,8 @@ docnumber: '51012'
 date:
 - type: published
   at: '2016-10-28'
+- type: updated
+  at: '2016-10-28'
 contributor:
 - role:
   - type: author
@@ -62,6 +64,11 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document defines a new iCalendar (RFC 5545) component that allows
+    small patches to be applied to large iCalendar data objects, allowing efficient
+    data updates. It also describes how the new component can be used with the CalDAV
+    calendar data access protocol (RFC 4791).</p>\n"
 status:
   stage:
     content: working-draft

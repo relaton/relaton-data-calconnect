@@ -14,6 +14,8 @@ docnumber: '1407'
 date:
 - type: published
   at: '2014-10-31'
+- type: updated
+  at: '2014-10-31'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,9 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Interoperability Test Event XXXI, September 29 - October
+    1, 2014.</p>\n"
 status:
   stage:
     content: published

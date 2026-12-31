@@ -14,6 +14,8 @@ docnumber: '1104'
 date:
 - type: published
   at: '2011-05-18'
+- type: updated
+  at: '2011-05-18'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Index to Calendaring and Scheduling Standards.</p>\n"
 status:
   stage:
     content: published

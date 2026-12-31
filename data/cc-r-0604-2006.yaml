@@ -14,6 +14,8 @@ docnumber: '0604'
 date:
 - type: published
   at: '2006-03-16'
+- type: updated
+  at: '2006-03-16'
 contributor:
 - role:
   - type: author
@@ -56,6 +58,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>iCalendar Recurrence Problems and Recommendations.</p>\n"
 status:
   stage:
     content: published

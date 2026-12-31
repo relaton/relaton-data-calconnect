@@ -58,6 +58,13 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides information models in support of the guidelines
+    specified in ISO 690, including models for the citation of information resources,
+    bibliographic references to information resources, and bibliographic reference
+    lists. The models are intended to facilitate data encoding and interchange of
+    citation and bibliographic information, and machine-readable bibliographic references
+    and citations.</p>\n"
 status:
   stage:
     content: published

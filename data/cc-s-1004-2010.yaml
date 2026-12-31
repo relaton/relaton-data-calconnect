@@ -14,6 +14,8 @@ docnumber: '1004'
 date:
 - type: published
   at: '2010-05-19'
+- type: updated
+  at: '2010-05-19'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Cal-WS Web Services API for Calendaring and Scheduling.</p>\n"
 status:
   stage:
     content: proposal

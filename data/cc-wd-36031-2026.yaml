@@ -1,0 +1,86 @@
+---
+id: CCWD360312026
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  content: Directory — vProfile — Personal and organization information
+  type: main
+docidentifier:
+- content: CC/WD 36031:2026
+  type: CalConnect
+  primary: true
+docnumber: '36031'
+date:
+- type: published
+  at: '2026-12-05'
+- type: updated
+  at: '2026-12-07'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: CalConnect
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        content: Ronald Tse
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    name:
+    - content: CalConnect
+    subdivision:
+    - name:
+      - content: VCARD
+      type: technical-committee
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: CalConnect
+edition:
+  content: '1'
+version:
+- content: '2026-12-07'
+language:
+- en
+script:
+- Latn
+abstract:
+- content: "<p>This document specifies the <em>vProfile</em>, a reference model for
+    the personal and organizational information held in directories of persons and
+    organizations. The model represents a person through a profile that carries personal
+    information, means of contact, affiliations to organizations together with the
+    roles held in them and the periods during which they are held, relationships to
+    other persons, qualifications together with their schemes, evidence and verification,
+    publications, and the availability of the person with its time zone and recurrence.
+    The model represents an organization through its name, legal name, abbreviation,
+    description, type, logos, location, means of contact and superior organizations.
+    Personal names and postal addresses are not redefined by this document: the profile
+    embeds the structured name model and the digital address model that are specified
+    in the companion documents of the same programme. This document also specifies
+    a representation of the model in JSON-LD, in which every resource is a linked
+    document with its own identifier, states the basic requirements on a profile interchange
+    service, gives representations of the model in XML and in vFormat, and states
+    the correspondence of the model with vCard 4.0, with JSContact and with the responsible-party
+    model of ISO 19115-1.</p>\n"
+status:
+  stage:
+    content: working-draft
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      name:
+      - content: CalConnect
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: cc

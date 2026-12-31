@@ -6,41 +6,31 @@
     "records_fetched": 0,
     "records_unchanged": 0,
     "records_written": 0,
-    "records_failed": 1,
+    "records_failed": 0,
     "records_unindexed": 0,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
-    "sources_fetched": 0,
-    "files_written": 0
+    "sources_fetched": 1,
+    "files_written": 191
   },
   "timings": {},
-  "upstream_errors": {
-    "HttpError": 1
-  },
+  "upstream_errors": {},
   "lists": {
-    "failed": [
-      {
-        "id": "calconnect",
-        "url": "https://standards.calconnect.org/cc/index.json",
-        "phase": "fetch",
-        "error": "HttpError",
-        "message": "HTTP 404"
-      }
-    ],
+    "failed": [],
     "unindexed": [],
     "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-30T20:30:54+00:00",
-  "finished_at": "2026-12-30T20:30:56+00:00",
-  "duration_seconds": 1.394,
+  "started_at": "2026-12-31T22:18:33+00:00",
+  "finished_at": "2026-12-31T22:18:53+00:00",
+  "duration_seconds": 20.102,
   "version": 1,
   "dataset": "calconnect",
   "repository": "relaton/relaton-data-calconnect",
-  "run_id": "52833945323",
-  "source_revision": "738b27d48cbfeb15e470a3c9e7c3f94e7392b68a",
+  "run_id": "53047251880",
+  "source_revision": "351c281184bf67a6bc2bbca8f53209f719927ff0",
   "options": {
     "output": ".",
     "limit": null,

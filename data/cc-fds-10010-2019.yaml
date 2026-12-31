@@ -14,6 +14,8 @@ docnumber: '10010'
 date:
 - type: published
   at: '2019-01-18'
+- type: updated
+  at: '2019-01-18'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,12 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document describes the agreement between CalConnect and ISO for
+    the cooperation of standards development and publication. It provides the principles
+    and necessary processes for collaborative cases between the parties: co-development
+    of a standardization work item proposed by either party, and submission of a CalConnect
+    document to ISO for its standardization process.</p>\n"
 status:
   stage:
     content: final-draft

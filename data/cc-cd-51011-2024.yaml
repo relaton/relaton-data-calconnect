@@ -14,6 +14,8 @@ docnumber: '51011'
 date:
 - type: published
   at: '2024-12-01'
+- type: updated
+  at: '2024-12-01'
 contributor:
 - role:
   - type: author
@@ -50,6 +52,10 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides a mechanism in iCalendar for consensus scheduling
+    of events, using the PARTICIPANT calendar component. It also defines new properties
+    for use within the PARTICIPANT calendar component.</p>\n"
 status:
   stage:
     content: committee-draft

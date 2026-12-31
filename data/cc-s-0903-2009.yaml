@@ -14,6 +14,8 @@ docnumber: '0903'
 date:
 - type: published
   at: '2009-04-15'
+- type: updated
+  at: '2009-04-15'
 contributor:
 - role:
   - type: author
@@ -65,7 +67,9 @@ language:
 script:
 - Latn
 abstract:
-- content: "<p>This document defines a standardized form of Freebusy read URL to improve interoperability between client and server implementations, while extending the functionality and utility through the use of optional parameters.</p>\n"
+- content: "<p>This document defines a standardized form of Freebusy read URL to improve
+    interoperability between client and server implementations, while extending the
+    functionality and utility through the use of optional parameters.</p>\n"
 status:
   stage:
     content: published

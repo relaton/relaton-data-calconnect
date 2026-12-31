@@ -14,6 +14,8 @@ docnumber: '0001'
 date:
 - type: published
   at: '2000-04-12'
+- type: updated
+  at: '2000-04-12'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Records of CalConnect I — April, 2000.</p>\n"
 status:
   stage:
     content: published

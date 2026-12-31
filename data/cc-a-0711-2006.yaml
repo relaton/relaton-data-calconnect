@@ -14,6 +14,8 @@ docnumber: '0711'
 date:
 - type: published
   at: '2007-02-02'
+- type: updated
+  at: '2007-02-02'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable VIII, 29 January - 2 February 2007.</p>\n"
 status:
   stage:
     content: published

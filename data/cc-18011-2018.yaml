@@ -14,6 +14,8 @@ docnumber: '18011'
 date:
 - type: published
   at: '2018-09-18'
+- type: updated
+  at: '2018-09-18'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,13 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides a standard, declarative representation of date
+    and time and time scale components called the explicit form, a grouped time scale
+    unit mechanism for grouping of date and time, and new duration representations
+    and mechanics for the calculation of date time formulas involving duration. Only
+    date elements from the Gregorian calendar and times from the 24-hour clock are
+    supported.</p>\n"
 status:
   stage:
     content: published

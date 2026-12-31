@@ -14,6 +14,8 @@ docnumber: '1701'
 date:
 - type: published
   at: '2017-03-08'
+- type: updated
+  at: '2017-03-08'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on CalConnect Conference XXXVIII, February 15-17, 2017.</p>\n"
 status:
   stage:
     content: published

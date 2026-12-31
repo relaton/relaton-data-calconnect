@@ -14,6 +14,8 @@ docnumber: '34100'
 date:
 - type: published
   at: '2019-02-02'
+- type: updated
+  at: '2019-02-02'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,12 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document describes the concepts and definitions related to time
+    scales and time scale authorities, and establishes codes representing their names,
+    current or in the past, on the basis of data obtained from official sources. It
+    specifies a registration authority that manages and disseminates the required
+    code lists.</p>\n"
 status:
   stage:
     content: working-draft

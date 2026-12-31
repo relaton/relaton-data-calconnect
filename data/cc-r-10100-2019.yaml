@@ -4,7 +4,8 @@ schema_version: v1.5.6
 type: standard
 title:
 - language: en
-  content: Alignment to international principles — WTO TBT principles for the Development of International Standards, Guides and Recommendations
+  content: Alignment to international principles — WTO TBT principles for the Development
+    of International Standards, Guides and Recommendations
   type: main
 docidentifier:
 - content: CC/R 10100:2019
@@ -13,6 +14,8 @@ docidentifier:
 docnumber: '10100'
 date:
 - type: published
+  at: '2019-03-18'
+- type: updated
   at: '2019-03-18'
 contributor:
 - role:
@@ -44,6 +47,12 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document describes the alignment of CalConnect practices and processes
+    to the WTO TBT principles stated in the Decision of the Committee on Principles
+    for the Development of International Standards, Guides and Recommendations. Actual
+    practices in the CalConnect standardization process are described in CalConnect
+    directives.</p>\n"
 status:
   stage:
     content: published

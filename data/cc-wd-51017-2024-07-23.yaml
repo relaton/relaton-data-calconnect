@@ -62,7 +62,8 @@ language:
 script:
 - Latn
 abstract:
-- content: "<p>This document defines a set of extensions to the iCalendar VALARM component to enhance use of alarms and improve interoperability between clients and servers.</p>\n"
+- content: "<p>This document defines a set of extensions to the iCalendar VALARM component
+    to enhance use of alarms and improve interoperability between clients and servers.</p>\n"
 status:
   stage:
     content: working-draft

@@ -14,6 +14,8 @@ docnumber: '0910'
 date:
 - type: published
   at: '2009-10-19'
+- type: updated
+  at: '2009-10-19'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable XVI, October 7-9 2009.</p>\n"
 status:
   stage:
     content: published

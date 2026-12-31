@@ -16,6 +16,8 @@ docnumber: '51002'
 date:
 - type: published
   at: '2018-11-30'
+- type: updated
+  at: '2018-11-30'
 contributor:
 - role:
   - type: author
@@ -54,6 +56,19 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: |
+    <p>This document specifies an integrity checking mechanism and related properties for:</p>
+
+    <ul><li><p>vObject (I-D.calconnect-vobject-vformat)</p>
+    </li>
+    <li><p>vCard version 4 (vCard v4) (RFC 6350); and</p>
+    </li>
+    <li><p>iCalendar (Internet Calendaring and Scheduling Core Object Specification) (RFC 5545)</p>
+    </li>
+    </ul>
+
+    <p>This work is produced by the CalConnect TC-VCARD and TC-CALENDAR committees.</p>
 status:
   stage:
     content: committee-draft

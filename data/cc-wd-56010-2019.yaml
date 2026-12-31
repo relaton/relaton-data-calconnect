@@ -14,6 +14,8 @@ docnumber: '56010'
 date:
 - type: published
   at: '2021-04-15'
+- type: updated
+  at: '2021-04-15'
 contributor:
 - role:
   - type: author
@@ -62,6 +64,9 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document defines methods for internationalization of vObject-compliant
+    standards, such as vCard 4.0 (RFC 6350) and iCalendar (RFC 5545).</p>\n"
 status:
   stage:
     content: working-draft

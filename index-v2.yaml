@@ -187,12 +187,6 @@
   :file: data/cc-a-0610-2006.yaml
 - :id:
     _type: pubid:calconnect:standard
-    series: Adv
-    number: '0611'
-    year: '2006'
-  :file: data/cc-adv-0611-2006.yaml
-- :id:
-    _type: pubid:calconnect:standard
     series: A
     number: '0612'
     year: '2006'
@@ -973,6 +967,12 @@
     number: '36010'
     year: '2019'
   :file: data/cc-wd-36010-2019.yaml
+- :id:
+    _type: pubid:calconnect:standard
+    series: WD
+    number: '36031'
+    year: '2026'
+  :file: data/cc-wd-36031-2026.yaml
 - :id:
     _type: pubid:calconnect:standard
     series: CD

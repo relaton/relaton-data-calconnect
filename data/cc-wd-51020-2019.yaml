@@ -62,7 +62,9 @@ language:
 script:
 - Latn
 abstract:
-- content: "<p>This specification defines an extension to Web Distributed Authoring and Versioning (WebDAV) to search for WebDAV collections based upon a set of client-supplied criteria.</p>\n"
+- content: "<p>This specification defines an extension to Web Distributed Authoring
+    and Versioning (WebDAV) to search for WebDAV collections based upon a set of client-supplied
+    criteria.</p>\n"
 status:
   stage:
     content: working-draft

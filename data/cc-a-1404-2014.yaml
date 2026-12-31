@@ -14,6 +14,8 @@ docnumber: '1404'
 date:
 - type: published
   at: '2014-06-09'
+- type: updated
+  at: '2014-06-09'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Interoperability Test Event XXX, May 19-21, 2014.</p>\n"
 status:
   stage:
     content: published

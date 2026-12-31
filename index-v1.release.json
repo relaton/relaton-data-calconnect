@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "index": "index-v1",
+  "sha256": "14cc01e860f48b10e6f0f3d64561ba6dc906f12b36e1a9e75e2f5176c5f283d4",
+  "bytes": 1613,
+  "count": 191,
+  "generated": "2026-12-31T22:18:53Z",
+  "source_revision": "351c281184bf67a6bc2bbca8f53209f719927ff0",
+  "run_id": "53047251880",
+  "repository": "relaton/relaton-data-calconnect"
+}

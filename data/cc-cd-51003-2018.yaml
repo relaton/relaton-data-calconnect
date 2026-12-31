@@ -14,6 +14,8 @@ docnumber: '51003'
 date:
 - type: published
   at: '2018-11-30'
+- type: updated
+  at: '2018-11-30'
 contributor:
 - role:
   - type: author
@@ -50,6 +52,10 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document updates RFC 5545 by defining a new repeating set of events
+    known as a series. Unlike recurrences, each instance is a separate entity with
+    a parent relationship to a specified template entity.</p>\n"
 status:
   stage:
     content: committee-draft

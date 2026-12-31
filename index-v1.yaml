@@ -247,8 +247,6 @@
   :file: data/cc-a-1903-2019.yaml
 - :id: CC/Adv 0514:2005
   :file: data/cc-adv-0514-2005.yaml
-- :id: CC/Adv 0611:2006
-  :file: data/cc-adv-0611-2006.yaml
 - :id: CC/Adv 0707.1:2007
   :file: data/cc-adv-0707-1-2007.yaml
 - :id: CC/Adv 0707:2007
@@ -347,6 +345,8 @@
   :file: data/cc-wd-34300-2019.yaml
 - :id: CC/WD 36010:2019
   :file: data/cc-wd-36010-2019.yaml
+- :id: CC/WD 36031:2026
+  :file: data/cc-wd-36031-2026.yaml
 - :id: CC/WD 51010:2017
   :file: data/cc-wd-51010-2017.yaml
 - :id: CC/WD 51012:2016

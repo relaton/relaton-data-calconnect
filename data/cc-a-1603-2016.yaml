@@ -14,6 +14,8 @@ docnumber: '1603'
 date:
 - type: published
   at: '2016-05-11'
+- type: updated
+  at: '2016-05-11'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on CalConnect Conference XXXVI, April 21-22, 2016.</p>\n"
 status:
   stage:
     content: published

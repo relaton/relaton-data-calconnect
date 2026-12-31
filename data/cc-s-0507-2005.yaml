@@ -14,6 +14,8 @@ docnumber: '0507'
 date:
 - type: published
   at: '2005-09-26'
+- type: updated
+  at: '2005-09-26'
 contributor:
 - role:
   - type: author
@@ -54,6 +56,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>CalDav Use Cases.</p>\n"
 status:
   stage:
     content: published

@@ -14,6 +14,8 @@ docnumber: '0513'
 date:
 - type: published
   at: '2005-09-15'
+- type: updated
+  at: '2005-09-15'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable IV, 13-15 September 2005.</p>\n"
 status:
   stage:
     content: published

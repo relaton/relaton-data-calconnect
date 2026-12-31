@@ -14,6 +14,8 @@ docnumber: '10001'
 date:
 - type: published
   at: '2019-01-18'
+- type: updated
+  at: '2019-01-18'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,11 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document formalizes the standardization and publication processes
+    of CalConnect. It describes the processes and requirements for the document types
+    produced by CalConnect — Directive, Standard, Guide, Specification, Amendment,
+    Technical Corrigendum and Report — covering their development, approval and publication.</p>\n"
 status:
   stage:
     content: published

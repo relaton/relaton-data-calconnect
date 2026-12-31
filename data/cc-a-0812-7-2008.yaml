@@ -14,6 +14,8 @@ docnumber: '0812-7'
 date:
 - type: published
   at: '2008-11-07'
+- type: updated
+  at: '2008-11-07'
 contributor:
 - role:
   - type: author
@@ -58,6 +60,9 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>A presentation on Stockholm University and membership in CalConnect,
+    given at the CalConnect December 2008 meeting.</p>\n"
 status:
   stage:
     content: published

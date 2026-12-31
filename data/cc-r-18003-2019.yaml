@@ -14,6 +14,8 @@ docnumber: '18003'
 date:
 - type: published
   at: '2019-01-18'
+- type: updated
+  at: '2019-01-18'
 contributor:
 - role:
   - type: author
@@ -56,6 +58,11 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document specifies guidelines for calendar and mail system operators
+    to detect the occurrence of calendar abuse, to consider processes and procedures
+    to mitigate calendar abuse, and to suggest acceptable (non-abusive) practices
+    with calendar usage.</p>\n"
 status:
   stage:
     content: published

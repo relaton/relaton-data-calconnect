@@ -14,6 +14,8 @@ docnumber: '0701'
 date:
 - type: published
   at: '2007-04-19'
+- type: updated
+  at: '2007-04-19'
 contributor:
 - role:
   - type: author
@@ -54,6 +56,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Min-IOP (Minimum Interoperable Subset) Use Cases for Tasks (VTODO).</p>\n"
 status:
   stage:
     content: published

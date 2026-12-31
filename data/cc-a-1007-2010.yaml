@@ -14,6 +14,8 @@ docnumber: '1007'
 date:
 - type: published
   at: '2010-07-05'
+- type: updated
+  at: '2010-07-05'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Timezone Service Protocol.</p>\n"
 status:
   stage:
     content: published

@@ -58,6 +58,11 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides a list of codes to represent calendar systems,
+    metadata to support the usage of those codes, and the corresponding maintenance
+    procedures. The codes were devised for usage in any application requiring the
+    expression of calendar systems in coded form, including for data interchange.</p>\n"
 status:
   stage:
     content: working-draft

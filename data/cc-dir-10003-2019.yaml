@@ -14,6 +14,8 @@ docnumber: '10003'
 date:
 - type: published
   at: '2019-01-18'
+- type: updated
+  at: '2019-01-18'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,14 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides the CalConnect patent policy, which governs
+    all standardization deliverables developed through the CalConnect standardization
+    process. The policy is identical in content to the ISO/IEC patent policy, except
+    that entity names such as ISO, IEC, ITU-T and ITU-R are changed to CalConnect,
+    and deliverables and processes pertaining to those entities are changed to their
+    CalConnect counterparts. Detailed arrangements arising from patents (licensing,
+    royalties, etc.) are left to the parties concerned.</p>\n"
 status:
   stage:
     content: published

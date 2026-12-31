@@ -14,6 +14,8 @@ docnumber: '1006'
 date:
 - type: published
   at: '2010-06-30'
+- type: updated
+  at: '2010-06-30'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>LINK Property Extension to iCalendar.</p>\n"
 status:
   stage:
     content: published

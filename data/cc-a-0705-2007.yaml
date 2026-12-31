@@ -14,6 +14,8 @@ docnumber: '0705'
 date:
 - type: published
   at: '2007-11-11'
+- type: updated
+  at: '2007-11-11'
 contributor:
 - role:
   - type: author
@@ -56,6 +58,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>CalConnect, Calendaring Interoperability and Calendaring Standards.</p>\n"
 status:
   stage:
     content: published

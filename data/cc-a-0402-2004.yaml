@@ -14,6 +14,8 @@ docnumber: '0402'
 date:
 - type: published
   at: '2004-07-30'
+- type: updated
+  at: '2004-07-30'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>July 2004 CalConnect Interoperability Test Results Spreadsheet.</p>\n"
 status:
   stage:
     content: published

@@ -14,6 +14,8 @@ docnumber: '1804'
 date:
 - type: published
   at: '2018-06-29'
+- type: updated
+  at: '2018-06-29'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,9 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on CalConnect Test Event and Developers Forum XLII, June 4-6,
+    2018.</p>\n"
 status:
   stage:
     content: published

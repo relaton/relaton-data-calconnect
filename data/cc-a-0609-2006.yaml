@@ -14,6 +14,8 @@ docnumber: '0609'
 date:
 - type: published
   at: '2006-07-24'
+- type: updated
+  at: '2006-07-24'
 contributor:
 - role:
   - type: author
@@ -54,6 +56,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Mobile Calendaring Questionnaire V2 Results.</p>\n"
 status:
   stage:
     content: published

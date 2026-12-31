@@ -14,6 +14,8 @@ docnumber: '0511'
 date:
 - type: published
   at: '2005-01-13'
+- type: updated
+  at: '2005-01-13'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable II, 11-13 January 2005.</p>\n"
 status:
   stage:
     content: published

@@ -55,7 +55,9 @@ language:
 script:
 - Latn
 abstract:
-- content: "<p>This specification defines a model for streaming calendar and contact data. This allows for a more efficient method for synchronizing collections of data and may be used to augment existing protocols such as CalDAV.</p>\n"
+- content: "<p>This specification defines a model for streaming calendar and contact
+    data. This allows for a more efficient method for synchronizing collections of
+    data and may be used to augment existing protocols such as CalDAV.</p>\n"
 status:
   stage:
     content: working-draft

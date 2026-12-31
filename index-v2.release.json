@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "1290a138d3301ee7b237df8e930a29776e97d8a9b31ce56fcac0a0e3357bd156",
-  "bytes": 1978,
+  "sha256": "5617c7e5aed5cb171b1427fc44d712b4dd878207062915ee771e59c7519f5bad",
+  "bytes": 2025,
   "count": 191,
-  "generated": "2026-12-25T19:33:26Z",
-  "source_revision": "3b6031008976f89b6b5c0cc45ddc49e31da7b7e4",
-  "run_id": "51836696750",
+  "generated": "2026-12-31T22:18:53Z",
+  "source_revision": "351c281184bf67a6bc2bbca8f53209f719927ff0",
+  "run_id": "53047251880",
   "repository": "relaton/relaton-data-calconnect"
 }

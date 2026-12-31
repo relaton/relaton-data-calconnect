@@ -14,6 +14,8 @@ docnumber: '0707.1'
 date:
 - type: published
   at: '2007-10-04'
+- type: updated
+  at: '2007-10-04'
 contributor:
 - role:
   - type: author
@@ -64,6 +66,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>CalConnect EDST Reflections and Recommendations.</p>\n"
 status:
   stage:
     content: published

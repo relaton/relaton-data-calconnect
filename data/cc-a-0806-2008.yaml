@@ -14,6 +14,8 @@ docnumber: '0806'
 date:
 - type: published
   at: '2008-10-08'
+- type: updated
+  at: '2008-10-08'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>CalConnect Technical Preview - Roundtable XIII.</p>\n"
 status:
   stage:
     content: published

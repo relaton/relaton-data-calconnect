@@ -14,6 +14,8 @@ docnumber: '0702'
 date:
 - type: published
   at: '2007-04-24'
+- type: updated
+  at: '2007-04-24'
 contributor:
 - role:
   - type: author
@@ -86,6 +88,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>January 2007 CalConnect Interoperability Test Report.</p>\n"
 status:
   stage:
     content: published

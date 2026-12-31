@@ -14,6 +14,8 @@ docnumber: '24229'
 date:
 - type: published
   at: '2022-05-16'
+- type: updated
+  at: '2022-05-16'
 contributor:
 - role:
   - type: author
@@ -56,6 +58,10 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>This document provides principles for establishing codes for the representation
+    of written language conversion systems, including transliteration and romanization
+    systems, in coded form, for use in any application requiring their expression.</p>\n"
 status:
   stage:
     content: working-draft

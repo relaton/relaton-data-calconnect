@@ -14,6 +14,8 @@ docnumber: '0602'
 date:
 - type: published
   at: '2006-01-24'
+- type: updated
+  at: '2006-01-24'
 contributor:
 - role:
   - type: author
@@ -54,6 +56,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>iCalendar Timezone Problems and Recommendations.</p>\n"
 status:
   stage:
     content: published

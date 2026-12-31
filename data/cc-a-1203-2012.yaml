@@ -14,6 +14,8 @@ docnumber: '1203'
 date:
 - type: published
   at: '2012-06-01'
+- type: updated
+  at: '2012-06-01'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable XXIV, May 23-25, 2012.</p>\n"
 status:
   stage:
     content: published

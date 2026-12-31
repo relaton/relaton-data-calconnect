@@ -14,6 +14,8 @@ docnumber: '0615'
 date:
 - type: published
   at: '2006-09-29'
+- type: updated
+  at: '2006-09-29'
 contributor:
 - role:
   - type: author
@@ -44,6 +46,8 @@ language:
 - en
 script:
 - Latn
+abstract:
+- content: "<p>Report on Roundtable VII, 26-29 September 2006.</p>\n"
 status:
   stage:
     content: published

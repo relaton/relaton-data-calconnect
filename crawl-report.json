@@ -12,7 +12,7 @@
     "prune_refused": 0,
     "collisions": 0,
     "sources_fetched": 1,
-    "files_written": 191
+    "files_written": 0
   },
   "timings": {},
   "upstream_errors": {},
@@ -23,14 +23,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-31T22:18:33+00:00",
-  "finished_at": "2026-12-31T22:18:53+00:00",
-  "duration_seconds": 20.102,
+  "started_at": "2027-01-01T21:08:01+00:00",
+  "finished_at": "2027-01-01T21:08:02+00:00",
+  "duration_seconds": 1.231,
   "version": 1,
   "dataset": "calconnect",
   "repository": "relaton/relaton-data-calconnect",
-  "run_id": "53047251880",
-  "source_revision": "351c281184bf67a6bc2bbca8f53209f719927ff0",
+  "run_id": "53199632523",
+  "source_revision": "c0468cbd8665c2c956168bde670b57dcb239099f",
   "options": {
     "output": ".",
     "limit": null,
